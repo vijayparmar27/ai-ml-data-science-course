@@ -1,0 +1,12 @@
+{"line_number": 2, "user_id": 1001, "name": "Vijay Patel", "email": "vijay@example.com", "city": "Ahmedabad", "status": "active", "age": 29}
+{"line_number": 3, "user_id": 1002, "name": "Rahul Shah", "email": "rahul@example.com", "city": "Surat", "status": "active", "age": 32}
+{"line_number": 5, "user_id": 1004, "name": "Neha Mehta", "email": "neha@example.com", "city": "Ahmedabad", "status": "active", "age": 27}
+{"line_number": 7, "user_id": 1006, "name": "Karan Shah", "email": "karan@example.com", "city": "Surat", "status": "active", "age": 22}
+{"line_number": 9, "user_id": 1008, "name": "Devang Parmar", "email": "devang@example.com", "city": "Ahmedabad", "status": "active", "age": 41}
+{"line_number": 11, "user_id": 1010, "name": "Arjun Rao", "email": "arjun@example.com", "city": "Mumbai", "status": "active", "age": 30}
+{"line_number": 12, "user_id": 1011, "name": "Sana Khan", "email": "sana@example.com", "city": "Ahmedabad", "status": "active", "age": 28}
+{"line_number": 14, "user_id": 1013, "name": "Aarav Shah", "email": "aarav@example.com", "city": "Surat", "status": "active", "age": 19}
+{"line_number": 16, "user_id": 1015, "name": "Kabir Joshi", "email": "kabir@example.com", "city": "Rajkot", "status": "active", "age": 37}
+{"line_number": 17, "user_id": 1016, "name": "Anaya Patel", "email": "anaya@example.com", "city": "Ahmedabad", "status": "active", "age": 23}
+{"line_number": 19, "user_id": 1018, "name": "Zoya Khan", "email": "zoya@example.com", "city": "Mumbai", "status": "active", "age": 21}
+{"line_number": 21, "user_id": 1020, "name": "Tara Rao", "email": "tara@example.com", "city": "Pune", "status": "active", "age": 34}
