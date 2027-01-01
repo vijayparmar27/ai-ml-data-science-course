@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Data (never commit raw/large datasets)
+data/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.xlsx
+*.sqlite
+*.db
+
+# Trained models & artifacts
+models/
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.h5
+
+# OS & editor
+.DS_Store
+.vscode/
+.idea/
